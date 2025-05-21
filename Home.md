@@ -46,3 +46,4 @@ I've included a Docklight file that has a handful of commands that works with th
 1. Pressing `version` button should return a version string.
 2. The 3 different `blink rate` buttons will change the blinking rate of the LED. Try it.
 3. Pressing the `stop mode` will will return `OK` and 1 second later the STM32 will be put into STOP mode. You should see the LED stop blinking and may be in the `Off` or `On` state. 
+4. Pressing `version` or a `blink rate` will wake up the STM32 and the `HAL_UARTEx_RxEventCallback` callback will copy the string command into a queue which will be parsed in the polling routine. 
