@@ -34,9 +34,15 @@ Lets make sure the USART is using the correct clock source. By default, the `PCL
 #### Docklight sequence file
 I've included a Docklight file that has a handful of commands that works with this project.
 1. In Docklight, do `File>Open Project` and select the `STM32_STOP_Mode.ptp` file that's included in the project's root directory.
+2. Select from the menu `Tools>Project Settings`. Select the COM port that the NUCLEO-G071RB comes up as. You should see something like `STMicroelectonics STLink Virtual COM Port` with the actual COM port preceding it.
+3. The rest should be default `115200, None, 8, 1`
 
 | Command | Description |
 | --- | --- |
 | `version` | retrieves a FW version
 | `stop mode` | the STM32 will enter STOP Mode in 1 second
 | `blink rate:x` | changes the blinking rate of the LED. Value used is in ms
+
+1. Pressing `version` button should return a version string.
+2. The 3 different `blink rate` buttons will change the blinking rate of the LED. Try it.
+3. Pressing the `stop mode` will will return `OK` and 1 second later the STM32 will be put into STOP mode. You should see the LED stop blinking and may be in the `Off` or `On` state. 
