@@ -38,8 +38,8 @@ Lets make sure the USART is using the correct clock source. By default, the `PCL
 | `PollingRoutine.c/h` | This has most of the code which is called from the main while loop. This was to avoid having a bunch of code mixed with ST's code to make it less cluttered. 
 | `RingBuffer.c/h` | This is a helper to point to the queue buffer and DMA data buffer.
 | `UART_DMA_Idle_Circular_Drv_STM32.c/h` | This is the UART DMA queue message buffer driver. This also buffers the DMA data in a larger circular buffer which complements the DMA circular buffer. 
-| `TimerCallback` | 
-| `IRQ_Handler.c | This has the `HAL_UARTEx_RxEventCallback` and `HAL_UART_TxCpltCallback` callbacks.
+| `TimerCallback.c/h` | If you want more information, you can see this video ...
+| `IRQ_Handler.c` | This has the `HAL_UARTEx_RxEventCallback` and `HAL_UART_TxCpltCallback` callbacks.
 | `ErrorStatus.c/h` | This is used to report any errors with short description
 | `StringManip.c/h` | 
 
