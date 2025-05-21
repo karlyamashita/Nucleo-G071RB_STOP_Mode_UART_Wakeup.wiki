@@ -27,9 +27,21 @@ Lets make sure the USART is using the correct clock source. By default, the `PCL
 4. If nothing needs to be changed, then you can close the IOC file.
 5. If something was changed, then do a `Alt + K` to generate code.
 
- 
-
 ![Image](https://github.com/user-attachments/assets/44b3477e-1188-4bd4-b7c4-7dc969db2d3d)
+
+
+***
+
+#### Project Files description
+| File | Description |
+| --- | --- |
+| `PollingRoutine.c/h` | This has most of the code which is called from the main while loop. This was to avoid having a bunch of code mixed with ST's code to make it less cluttered. 
+| `RingBuffer.c/h` | This is a helper to point to the queue buffer and DMA data buffer.
+| `UART_DMA_Idle_Circular_Drv_STM32.c/h` | This is the UART DMA queue message buffer driver. This also buffers the DMA data in a larger circular buffer which complements the DMA circular buffer. 
+| `TimerCallback` | 
+| `IRQ_Handler.c | This has the `HAL_UARTEx_RxEventCallback` and `HAL_UART_TxCpltCallback` callbacks.
+| `ErrorStatus.c/h` | This is used to report any errors with short description
+
 
 #### Docklight sequence file
 I've included a Docklight file that has a handful of commands that works with this project.
