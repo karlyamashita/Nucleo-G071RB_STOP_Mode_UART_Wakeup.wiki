@@ -42,6 +42,7 @@ Lets make sure the USART is using the correct clock source. By default, the `PCL
 | `IRQ_Handler.c` | This has the `HAL_UARTEx_RxEventCallback` and `HAL_UART_TxCpltCallback` callbacks.
 | `ErrorStatus.c/h` | This is used to report any errors with short description
 | `StringManip.c/h` | Removes spaces and lower case strings.
+| `stm32g0xx_it.c` | There is a call from the `SysTick_Handler` to `TimerCallbackTick`. Without this call, the LED won't blink!
 
 
 #### Docklight sequence file
