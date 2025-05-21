@@ -41,7 +41,7 @@ Lets make sure the USART is using the correct clock source. By default, the `PCL
 | `TimerCallback.c/h` | If you want more information, you can see this video on how useful this [TimerCallback](https://www.youtube.com/watch?v=o0qhmXR5LD0) can be
 | `IRQ_Handler.c` | This has the `HAL_UARTEx_RxEventCallback` and `HAL_UART_TxCpltCallback` callbacks.
 | `ErrorStatus.c/h` | This is used to report any errors with short description
-| `StringManip.c/h` | 
+| `StringManip.c/h` | Removes spaces and lower case strings.
 
 
 #### Docklight sequence file
