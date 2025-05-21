@@ -33,6 +33,7 @@ Lets make sure the USART is using the correct clock source. By default, the `PCL
 
 #### Docklight sequence file
 I've included a Docklight file that has a handful of commands that works with this project.
+1. In Docklight, do `File>Open Project` and select the `STM32_STOP_Mode.ptp` file that's included in the project's root directory.
 
 | Command | Description |
 | --- | --- |
