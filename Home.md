@@ -3,8 +3,24 @@
 This project will show you how to use HAL_UARTEx_ReceiveToIdle_DMA to receive variable length commands and to queue each message for parsing in the polling routine. This will also show you how to configure the USART prior to entering STOP Mode, in order for the USART to wake up the STM32 when a new command is being received.
 
 
+#### Hardware and Software
+[NUCLEO-G071RB](https://amzn.to/43CfAc6)<br>
+[Docklight or Docklight Scripting](https://docklight.de/downloads/)<br>
+[STM32CubeIDE](https://www.st.com/en/development-tools/stm32cubeide.html)
+
+1. Install the `STM32CubeIDE` and `Docklight` programs on your computer.
+2. Clone this project from `https://github.com/karlyamashita/Nucleo-G071RB_STOP_Mode_UART_Wakeup`
+
+
+
+#### Importing this project into STM32CubeIDE
+1. Start STM32CubeIDE
+2. From the Menu bar, click File>Import.
+3. Then select `Existing Projects into Workspace`
+4. Browse to the location where you cloned this project and select the folder `Nucleo-G071RB_STOP_Mode_UART_Wakeup`, then click `Finish`
+
 #### Changing USART2 Clock selection
-By default, the `PCLK` is used for the clock source. In order for the STM32 to wake up from STOP Mode using USART interrupt, you must use `HSI` as the clock source.
+Lets make sure the USART is using the correct clock source. By default, the `PCLK` is used for the clock source. In order for the STM32 to wake up from STOP Mode using USART interrupt, you must use `HSI` as the clock source. So make sure the radial button for `HSI` is selected.
 
 ![Image](https://github.com/user-attachments/assets/44b3477e-1188-4bd4-b7c4-7dc969db2d3d)
 
