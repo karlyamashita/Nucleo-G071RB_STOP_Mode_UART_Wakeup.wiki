@@ -21,6 +21,13 @@ This project will show you how to use HAL_UARTEx_ReceiveToIdle_DMA to receive va
 
 #### Changing USART2 Clock selection
 Lets make sure the USART is using the correct clock source. By default, the `PCLK` is used for the clock source. In order for the STM32 to wake up from STOP Mode using USART interrupt, you must use `HSI` as the clock source. So make sure the radial button for `HSI` is selected.
+1. In the Project Explorer, expand the project tree. From there double click `Nucleo-G071RB_STOP_Mode_UART_Wakeup.ioc` file to open it.
+2. Click the `Clock Configuration` tab.
+3. Near the right side of the diagram, find the `USART2 Clock Mux` and verify `HSI` is selected. 
+4. If nothing needs to be changed, then you can close the IOC file.
+5. If something was changed, then do a `Alt + K` to generate code.
+
+ 
 
 ![Image](https://github.com/user-attachments/assets/44b3477e-1188-4bd4-b7c4-7dc969db2d3d)
 
