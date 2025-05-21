@@ -32,7 +32,7 @@ Lets make sure the USART is using the correct clock source. By default, the `PCL
 ![Image](https://github.com/user-attachments/assets/44b3477e-1188-4bd4-b7c4-7dc969db2d3d)
 
 #### Docklight sequence file
-I've included a Docklight file that has a handful of commands.
+I've included a Docklight file that has a handful of commands that works with this project.
 
 | Command | Description |
 | --- | --- |
