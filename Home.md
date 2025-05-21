@@ -15,4 +15,4 @@ I've included a Docklight file that has a handful of commands.
 | --- | --- |
 | `version` | retrieves a FW version
 | `stop mode` | the STM32 will enter STOP Mode in 1 second
-| `blink rate` | changes the blinking rate of the LED
+| `blink rate:x` | changes the blinking rate of the LED. Value in ms
